@@ -22,6 +22,7 @@ jobs:
     with:
       working-directory: .
       python-version: '3.12'
+      postgres-db: lead_management
   security_scan:
     name: Security Scan
     uses: Tuhin-SnapD/github-maintenance/.github/workflows/reusable-security-scan.yml@main
