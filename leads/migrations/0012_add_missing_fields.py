@@ -1,6 +1,11 @@
-# Generated manually to add missing fields
+# Generated manually to add missing fields.
+#
+# This migration originally added leads.Category.color, but 0011_add_timestamp_fields
+# already adds that exact field and this migration depends on it, so every fresh
+# database failed here with: column "color" of relation "leads_category" already exists.
+# The operation is kept as a no-op so migration history and names stay intact.
 
-from django.db import migrations, models
+from django.db import migrations
 
 
 class Migration(migrations.Migration):
@@ -9,11 +14,4 @@ class Migration(migrations.Migration):
         ('leads', '0011_add_timestamp_fields'),
     ]
 
-    operations = [
-        # Add color field to Category if it doesn't exist
-        migrations.AddField(
-            model_name='category',
-            name='color',
-            field=models.CharField(default='#3B82F6', help_text='Hex color code for category display', max_length=7),
-        ),
-    ] 
+    operations = []
