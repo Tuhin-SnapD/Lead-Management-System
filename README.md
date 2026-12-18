@@ -3,7 +3,7 @@
 [![Python](https://img.shields.io/badge/Python-3.12+-blue.svg)](https://python.org)
 [![Django](https://img.shields.io/badge/Django-5.2.18-green.svg)](https://djangoproject.com)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-Production%20Ready-brightgreen.svg)](https://github.com/yourusername/Lead-Management-System)
+[![Status](https://img.shields.io/badge/status-working%20demo-orange.svg)](https://github.com/Tuhin-SnapD/Lead-Management-System)
 
 A modern, feature-rich Django-based lead management system designed for sales teams to efficiently manage customer leads, agents, and sales processes with a beautiful, responsive interface. Includes advanced features like ML-powered lead scoring, automated follow-ups, and comprehensive analytics.
 
@@ -68,7 +68,7 @@ The system is configured to work **without Redis** by default. If you encounter 
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/Lead-Management-System.git
+git clone https://github.com/Tuhin-SnapD/Lead-Management-System.git
 cd Lead-Management-System
 ```
 
@@ -486,8 +486,8 @@ If you see `[WinError 10061] No connection could be made because the target mach
 If you encounter other issues:
 
 - 📧 Email: support@leadflow.com
-- 🐛 Issues: [GitHub Issues](https://github.com/yourusername/Lead-Management-System/issues)
-- 📖 Documentation: [Wiki](https://github.com/yourusername/Lead-Management-System/wiki)
+- 🐛 Issues: [GitHub Issues](https://github.com/Tuhin-SnapD/Lead-Management-System/issues)
+- 📖 Documentation: [Wiki](https://github.com/Tuhin-SnapD/Lead-Management-System/wiki)
 
 ## 📚 Additional Documentation
 
