@@ -36,7 +36,7 @@ pandas==2.1.4
 numpy==1.26.4
 
 # Task Scheduling and Background Jobs
-celery==5.3.4
+celery==5.7.0
 redis==5.0.1
 django-celery-beat==2.9.0
 
