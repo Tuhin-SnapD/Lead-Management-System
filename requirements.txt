@@ -37,7 +37,7 @@ numpy==1.26.4
 
 # Task Scheduling and Background Jobs
 celery==5.7.0
-redis==5.0.1
+redis==8.2.1
 django-celery-beat==2.9.0
 
 # API and REST
