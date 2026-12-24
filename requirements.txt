@@ -28,7 +28,7 @@ pytest-django==4.14.0
 
 # Code quality
 black==26.10.1
-flake8==6.1.0
+flake8==7.5.0
 
 # Machine Learning and Data Analysis
 scikit-learn==1.10.0
