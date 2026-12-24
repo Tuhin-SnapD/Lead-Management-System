@@ -1,6 +1,6 @@
 # Core Django
 Django==5.2.20
-asgiref==3.13.0
+asgiref==3.14.0
 
 # Database
 psycopg2-binary==2.9.9
