@@ -32,7 +32,7 @@ flake8==7.5.0
 
 # Machine Learning and Data Analysis
 scikit-learn==1.10.0
-pandas==2.1.4
+pandas==3.1.2
 numpy==1.26.4
 
 # Task Scheduling and Background Jobs
